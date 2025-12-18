@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icon Automotive | Think Different</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-black text-white">
+
+    <!-- Global Navigation -->
+    <nav class="px-8 py-5">
+        <div class="max-w-[1600px] mx-auto flex justify-between items-center">
+            <a href="index.html">
+                <img src="logo.png" alt="Icon Automotive" class="h-10 md:h-12 w-auto object-contain">
+            </a>
+            
+            <div class="hidden lg:flex items-center gap-12">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="catalog.html" class="nav-link">Catalog</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="catalog.html" class="btn-premium hidden sm:block !py-2 !px-5 !text-[9px]">Inventory</a>
+                <button class="lg:hidden text-2xl"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden bg-mesh">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=2000" class="w-full h-full object-cover opacity-50 parallax-img" alt="Luxury Car">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-5xl">
+            <p class="fade-up uppercase tracking-[0.6em] text-red-600 text-xs font-bold mb-6">Redefining Industry Standards</p>
+            <h1 class="fade-up text-6xl md:text-[10rem] font-orenburg leading-none mb-4 tracking-tighter">Think different.</h1>
+            <p class="fade-up text-zinc-400 max-w-xl mx-auto mb-12 text-sm md:text-lg leading-relaxed font-light">
+                Revolutionizing automotive luxury in Africa through verified world-class deliverables.
+            </p>
+            <div class="fade-up flex flex-wrap justify-center gap-6">
+                <a href="catalog.html" class="btn-premium btn-red">View Collection</a>
+                <a href="services.html" class="btn-premium">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="py-32 bg-black px-8">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-orenburg">Latest Icons</h2>
+                    <p class="text-zinc-500 mt-2">Discover our recently verified luxury acquisitions.</p>
+                </div>
+                <a href="catalog.html" class="group text-xs uppercase tracking-widest font-bold flex items-center gap-3">
+                    View Entire Catalog <i class="fas fa-arrow-right text-red-600 transition-transform group-hover:translate-x-2"></i>
+                </a>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8" id="featured-grid">
+                <!-- Content via script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Bar -->
+    <section class="py-24 border-y border-white/5 bg-zinc-950 px-8 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-2xl md:text-3xl font-orenburg italic opacity-80 leading-relaxed">
+                "To revolutionise the culture, standards, and deliverables of the automotive industry, building the leading African auto brand."
+            </h3>
+        </div>
+    </section>
+
+    <!-- Global Footer -->
+    <footer>
+        <div class="max-w-[1400px] mx-auto px-8">
+            <div class="grid lg:grid-cols-4 gap-16 mb-20">
+                <div class="col-span-1">
+                    <img src="logo.png" alt="Icon Automotive" class="h-12 w-auto mb-8 filter brightness-200">
+                    <p class="text-zinc-500 text-sm leading-relaxed mb-8">
+                        Redefining the standards of automotive luxury in Africa. Verified vehicles, world-class service.
+                    </p>
+                    <div class="flex gap-5">
+                        <a href="#" class="text-zinc-500 hover:text-red-600 transition-colors"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-zinc-500 hover:text-red-600 transition-colors"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="#" class="text-zinc-500 hover:text-red-600 transition-colors"><i class="fab fa-tiktok text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-[0.2em] mb-8 text-white">The Brand</h4>
+                    <ul class="space-y-4 text-sm text-zinc-500">
+                        <li><a href="about.html" class="hover:text-white transition-colors">Our Vision</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="catalog.html" class="hover:text-white transition-colors">Car Collection</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-[0.2em] mb-8 text-white">Contact</h4>
+                    <ul class="space-y-4 text-sm text-zinc-500">
+                        <li class="flex items-start gap-3"><i class="fas fa-map-marker-alt text-red-600"></i> Ibadan, Oyo State, Nigeria</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-phone text-red-600"></i> 0708 506 0716</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-phone text-red-600"></i> +234 904 560 0891</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-[0.2em] mb-8 text-white">Inventory</h4>
+                    <ul class="space-y-4 text-sm text-zinc-500">
+                        <li><a href="catalog.html" class="hover:text-white">Brand New</a></li>
+                        <li><a href="catalog.html" class="hover:text-white">Foreign Used</a></li>
+                        <li><a href="catalog.html" class="hover:text-white">Nigerian Used</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-[10px] text-zinc-600 uppercase tracking-widest">© 2024 ICON AUTOMOTIVE. ALL RIGHTS RESERVED.</p>
+                <div class="flex items-center gap-4">
+                    <span class="text-[10px] text-zinc-600 uppercase tracking-widest">Website by</span>
+                    <a href="https://adekani.com.ng" target="_blank">
+                        <img src="adekani.png" alt="Adekani" class="footer-credit-logo">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Hero animation
+        gsap.to(".fade-up", {
+            opacity: 1,
+            y: 0,
+            duration: 1.5,
+            stagger: 0.2,
+            ease: "power4.out"
+        });
+
+        // Load preview
+        async function loadPreview() {
+            const response = await fetch('cars.json');
+            const data = await response.json();
+            const grid = document.getElementById('featured-grid');
+            grid.innerHTML = data.cars.slice(0, 3).map(car => `
+                <div class="car-card group">
+                    <a href="car.html?id=${car.id}">
+                        <div class="aspect-[16/10] overflow-hidden relative">
+                            <img src="${car.images[0]}" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors"></div>
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-red-600 px-3 py-1 text-[9px] font-bold uppercase tracking-widest">${car.usageState}</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-orenburg mb-2">${car.brand} ${car.model}</h3>
+                            <div class="flex justify-between items-center border-t border-white/5 pt-6">
+                                <p class="text-zinc-500 text-xs">${car.year} | ${car.location}</p>
+                                <p class="text-red-600 font-bold">₦${car.price.toLocaleString()}</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            `).join('');
+        }
+        loadPreview();
+    </script>
+</body>
+</html>

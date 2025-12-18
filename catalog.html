@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | Icon Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white">
+
+    <nav class="px-8 py-5">
+        <div class="max-w-[1600px] mx-auto flex justify-between items-center">
+            <a href="index.html"><img src="logo.png" alt="Icon Automotive" class="h-10"></a>
+            <div class="hidden lg:flex items-center gap-12">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="catalog.html" class="nav-link active">Catalog</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <a href="catalog.html" class="btn-premium !py-2 !px-5 !text-[9px]">Inventory</a>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-12 px-8 max-w-[1400px] mx-auto">
+        <h1 class="text-6xl md:text-[7rem] font-orenburg mb-8">Collection.</h1>
+        <div class="flex flex-wrap items-center gap-6 py-8 border-t border-white/5">
+            <select id="filter-usage" class="bg-zinc-900 border border-white/5 text-[10px] uppercase tracking-widest p-4 focus:border-red-600 outline-none">
+                <option value="">All Usage</option>
+                <option value="Brand New">Brand New</option>
+                <option value="Foreign Used">Foreign Used</option>
+                <option value="Nigerian Used">Nigerian Used</option>
+            </select>
+            <select id="filter-location" class="bg-zinc-900 border border-white/5 text-[10px] uppercase tracking-widest p-4 focus:border-red-600 outline-none">
+                <option value="">All Locations</option>
+                <option value="Lagos">Lagos</option>
+                <option value="Abuja">Abuja</option>
+                <option value="Ibadan">Ibadan</option>
+            </select>
+            <select id="filter-price" class="bg-zinc-900 border border-white/5 text-[10px] uppercase tracking-widest p-4 focus:border-red-600 outline-none">
+                <option value="">Any Price</option>
+                <option value="0-50000000">Under 50M</option>
+                <option value="50000000-150000000">50M - 150M</option>
+                <option value="150000000">Above 150M</option>
+            </select>
+        </div>
+    </header>
+
+    <section class="pb-32 px-8 max-w-[1400px] mx-auto min-h-[50vh]">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="catalog-grid">
+            <!-- Rendered by JS -->
+        </div>
+    </section>
+
+    <!-- Global Footer Included -->
+    <script src="script.js"></script>
+</body>
+</html>

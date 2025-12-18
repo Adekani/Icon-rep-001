@@ -1,0 +1,32 @@
+{
+  "cars": [
+    {
+      "id": "ICON-G63-001",
+      "brand": "Mercedes-Benz",
+      "model": "G63 AMG",
+      "year": 2022,
+      "price": 185000000,
+      "location": "Lagos",
+      "usageState": "Foreign Used",
+      "faceliftYear": 2024,
+      "images": [
+        "https://images.unsplash.com/photo-1520031441872-265e4ff70366?q=80&w=2000",
+        "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?q=80&w=2000"
+      ],
+      "bio": "A titan of the road. This verified G63 AMG combines brutal performance with uncompromising luxury. Fully documented and serviced by certified technicians."
+    },
+    {
+      "id": "ICON-LX-002",
+      "brand": "Lexus",
+      "model": "LX600",
+      "year": 2023,
+      "price": 240000000,
+      "location": "Abuja",
+      "usageState": "Brand New",
+      "images": [
+        "https://images.unsplash.com/photo-1621135802920-133df287f89c?q=80&w=2000"
+      ],
+      "bio": "The pinnacle of Japanese engineering. This LX600 Ultra Luxury edition offers a first-class travel experience on any terrain."
+    }
+  ]
+}

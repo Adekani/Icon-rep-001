@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Icon Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white">
+
+    <nav class="px-8 py-5">
+        <div class="max-w-[1600px] mx-auto flex justify-between items-center">
+            <a href="index.html"><img src="logo.png" alt="Icon Automotive" class="h-10"></a>
+            <div class="hidden lg:flex items-center gap-12">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="catalog.html" class="nav-link">Catalog</a>
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <a href="catalog.html" class="btn-premium !py-2 !px-5 !text-[9px]">Inventory</a>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-24 px-8 text-center bg-mesh">
+        <h1 class="text-6xl md:text-[7rem] font-orenburg mb-4">Deliverables.</h1>
+        <p class="text-zinc-500 uppercase tracking-[0.4em] text-xs">Redefining the ownership culture</p>
+    </header>
+
+    <section class="py-32 px-8 max-w-[1400px] mx-auto">
+        <div class="grid lg:grid-cols-2 gap-8">
+            <!-- Purchase -->
+            <div class="group relative overflow-hidden bg-zinc-900 p-16 flex flex-col justify-between aspect-square lg:aspect-video border border-white/5 transition-all hover:border-red-600/50">
+                <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-100 transition-opacity">
+                    <i class="fas fa-shopping-cart text-6xl text-red-600"></i>
+                </div>
+                <div>
+                    <span class="text-zinc-600 font-orenburg text-4xl mb-4 block">01</span>
+                    <h2 class="text-4xl font-orenburg mb-6">Vehicle Purchase</h2>
+                    <p class="text-zinc-400 text-lg font-light leading-relaxed max-w-md">
+                        Allow our experts to guide you through the acquisition of your next luxury asset. We verify, inspect, and negotiate on your behalf.
+                    </p>
+                </div>
+                <button onclick="contactService('buy')" class="btn-premium w-fit !border-red-600/30 hover:!border-red-600">Secure Purchase</button>
+            </div>
+
+            <!-- Sell -->
+            <div class="group relative overflow-hidden bg-zinc-900 p-16 flex flex-col justify-between aspect-square lg:aspect-video border border-white/5 transition-all hover:border-red-600/50">
+                <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-100 transition-opacity">
+                    <i class="fas fa-hand-holding-usd text-6xl text-red-600"></i>
+                </div>
+                <div>
+                    <span class="text-zinc-600 font-orenburg text-4xl mb-4 block">02</span>
+                    <h2 class="text-4xl font-orenburg mb-6">Concierge Sales</h2>
+                    <p class="text-zinc-400 text-lg font-light leading-relaxed max-w-md">
+                        We leverage our high-authority brand and network to sell your vehicle at its true market value with zero hassle to you.
+                    </p>
+                </div>
+                <button onclick="contactService('sell')" class="btn-premium w-fit !border-red-600/30 hover:!border-red-600">Sell My Car</button>
+            </div>
+
+            <!-- Fleet -->
+            <div class="group relative overflow-hidden bg-zinc-900 p-16 flex flex-col justify-between aspect-square lg:aspect-video border border-white/5 transition-all hover:border-red-600/50">
+                <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-100 transition-opacity">
+                    <i class="fas fa-building text-6xl text-red-600"></i>
+                </div>
+                <div>
+                    <span class="text-zinc-600 font-orenburg text-4xl mb-4 block">03</span>
+                    <h2 class="text-4xl font-orenburg mb-6">Company Fleet</h2>
+                    <p class="text-zinc-400 text-lg font-light leading-relaxed max-w-md">
+                        Intelligent procurement and management for corporate organizations. Aligning your fleet with your corporate prestige.
+                    </p>
+                </div>
+                <button onclick="contactService('fleet')" class="btn-premium w-fit !border-red-600/30 hover:!border-red-600">Corporate Portal</button>
+            </div>
+
+            <!-- Management -->
+            <div class="group relative overflow-hidden bg-zinc-900 p-16 flex flex-col justify-between aspect-square lg:aspect-video border border-white/5 transition-all hover:border-red-600/50">
+                <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-100 transition-opacity">
+                    <i class="fas fa-tasks text-6xl text-red-600"></i>
+                </div>
+                <div>
+                    <span class="text-zinc-600 font-orenburg text-4xl mb-4 block">04</span>
+                    <h2 class="text-4xl font-orenburg mb-6">Asset Management</h2>
+                    <p class="text-zinc-400 text-lg font-light leading-relaxed max-w-md">
+                        Beyond the purchase. We optimize the lifespan, maintenance, and resale cycles of your entire automotive portfolio.
+                    </p>
+                </div>
+                <button onclick="contactService('fleet')" class="btn-premium w-fit !border-red-600/30 hover:!border-red-600">Fleet Management</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Footer Included -->
+    <script src="script.js"></script>
+</body>
+</html>
